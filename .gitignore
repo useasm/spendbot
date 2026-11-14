@@ -1,0 +1,4 @@
+spendbot
+*.db
+.env
+.DS_Store
